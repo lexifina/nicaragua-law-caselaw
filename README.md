@@ -1,0 +1,9 @@
+# Nicaragua case law: Corte Suprema de Justicia and appellate courts
+
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Nicaragua's case law, which global-law reads at `nicaragua/national/caselaw/`.
+
+Sentencias of the Corte Suprema de Justicia de Nicaragua (Corte Plena and its Salas: Constitucional, Civil, Penal, Contencioso Administrativo), the Tribunales de Apelaciones and the Tribunal Nacional Laboral de Apelación, as the Poder Judicial published them: the Boletín Judicial (1913-1922, 1990-1997), the CEDIJ document repository, the Salas' PDF collections and the TNLA's sentencias, plus 11 constitutional judgments published in La Gaceta (Normas Jurídicas de Nicaragua). The Poder Judicial's sites refuse connections from our network, so every Poder Judicial text is taken from a web archive's copy of the Court's own page or PDF: the Internet Archive's Wayback Machine (`url` in each file) or Common Crawl (`copy`); `original_url` is the Court's address. One file per sentencia and one commit per sentencia, in the order decided, dated the day of the sentencia. Protected cases (minors, family, sexual offences, health, asylum) are left out.
+
+Layout: `<court>/<year>/sentencia-<number>-<year>.md` (`corte-suprema`, `corte-plena`, `sala-constitucional`, `sala-civil`, `sala-penal`, `sala-contencioso-administrativo`, `tribunal-de-apelaciones-<circunscripción>`, `tribunal-nacional-laboral-de-apelaciones`), each with YAML front matter (court, date, number, url, source, original_url).
+
+Currently: 1,445 sentencias published, 1911-01-20 to 2016-03-02 (1.51% of an estimated 95,391 sentencias: the courts' own numbering in the years these copies come from, and the Corte Suprema's 2,522 resolved recursos a year (Anuario Estadístico 2021) for every year since 1990); 217 held back as protected.

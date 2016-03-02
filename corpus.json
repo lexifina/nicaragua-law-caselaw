@@ -1,0 +1,11 @@
+{
+  "path": "nicaragua/national/caselaw",
+  "name": "Nicaragua: jurisprudencia / case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "ni/national/caselaw",
+  "coverage": "1,445 sentencias of the Corte Suprema de Justicia, Tribunales de Apelaciones and Tribunal Nacional Laboral de Apelación, one file and one commit each, dated the day of the sentencia",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
