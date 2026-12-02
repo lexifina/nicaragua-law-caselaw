@@ -4,8 +4,8 @@
   "language": "es",
   "kind": "judgments",
   "history": "in-force",
-  "in_force_trailer": "In-force",
+  "in_force_trailer": "Published",
   "corpus": "ni/national/caselaw",
-  "coverage": "11 decisions, one file and one commit each, dated the day decided",
+  "coverage": "11 decisions, one file and one commit each, dated the day La Gaceta published them",
   "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
 }
