@@ -1,6 +1,6 @@
 # Nicaragua: jurisprudencia / case law
 
-Private. Sentencias de la Corte Suprema de Justicia de Nicaragua as published in La Gaceta, Diario Oficial, taken
+Sentencias de la Corte Suprema de Justicia de Nicaragua as published in La Gaceta, Diario Oficial, taken
 from Normas Jurídicas de Nicaragua (Asamblea Nacional, http://legislacion.asamblea.gob.ni/Normaweb.nsf, category
 "Sentencia CSJ"): 11 judgments on the constitutionality of laws, 2000-2016.
 
